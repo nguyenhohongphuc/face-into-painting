@@ -1,0 +1,4 @@
+opencv-python>=4.8   # neu dung cv2.seamlessClone (5.1.0) phai truyen mask.copy(): ham ghi de len mask; Poisson tu cai trong src/poisson.py
+numpy>=1.26
+scipy>=1.11
+matplotlib>=3.8

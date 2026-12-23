@@ -1,0 +1,17 @@
+# Chỉ đưa code lên GitHub: chặn mọi thứ ở thư mục gốc, rồi mở lại từng mục cần giữ.
+/*
+
+!/.gitignore
+!/README.md
+!/requirements.txt
+!/environment.yml
+!/src/
+
+# script tạo hình cho báo cáo (là code), còn lại của report/ thì bỏ
+!/report/
+/report/*
+!/report/make_figures.py
+
+# file sinh ra khi chạy Python
+__pycache__/
+*.pyc
